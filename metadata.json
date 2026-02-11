@@ -1,0 +1,7 @@
+{
+  "name": "CattleLog AI",
+  "description": "AI-powered cattle pedigree scanner and registry. Take a photo of a bloodline certificate to automatically extract and register cattle data.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
